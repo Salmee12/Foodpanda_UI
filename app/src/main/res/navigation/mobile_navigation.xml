@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/home_page">
+
+    <fragment
+        android:id="@+id/home_page"
+        android:name="com.example.bottomnavigation.rnd.HomePage"
+        android:label="Food"
+        tools:layout="@layout/fragment_home_page" />
+
+    <fragment
+        android:id="@+id/grocery_page"
+        android:name="com.example.bottomnavigation.rnd.GroceryPage"
+        android:label="Grocery"
+        tools:layout="@layout/fragment_grocery_page" />
+
+    <fragment
+        android:id="@+id/search_page"
+        android:name="com.example.bottomnavigation.rnd.SearchPage"
+        android:label="Search"
+        tools:layout="@layout/fragment_search_page" />
+
+    <fragment
+        android:id="@+id/accounts_page"
+        android:name="com.example.bottomnavigation.rnd.AccountsPage"
+        android:label="Account"
+        tools:layout="@layout/fragment_accounts_page" />
+</navigation>

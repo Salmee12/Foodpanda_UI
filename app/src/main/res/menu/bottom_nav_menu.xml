@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/home_page"
+        android:icon="@drawable/cutlery"
+        android:title="Food" />
+
+    <item
+        android:id="@+id/grocery_page"
+        android:icon="@drawable/shop"
+        android:title="Grocery" />
+
+    <item
+        android:id="@+id/search_page"
+        android:icon="@drawable/magnifier"
+        android:title="Search" />
+    <item
+        android:id="@+id/accounts_page"
+        android:icon="@drawable/user"
+        android:title="Account" />
+
+</menu>
